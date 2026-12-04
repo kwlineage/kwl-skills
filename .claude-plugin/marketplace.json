@@ -1,0 +1,13 @@
+{
+  "name": "kwlineage",
+  "owner": {
+    "name": "KWL"
+  },
+  "description": "KWL's Claude plugins. Behavioural intelligence on European consumer markets, through KWL's connector.",
+  "plugins": [
+    {
+      "name": "kwl",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "kwl",
+  "displayName": "KWL",
+  "version": "0.1.0",
+  "description": "Behavioural intelligence on European consumer markets, through KWL's connector. Routes each question to the tool that owns it, relays the limits attached to a finding, and declines to answer as KWL when the connector is not attached.",
+  "author": {
+    "name": "KWL",
+    "url": "https://www.kwlineage.com"
+  },
+  "homepage": "https://www.kwlineage.com/skill/connect/",
+  "repository": "https://github.com/kwlineage/kwl-skills",
+  "license": "MIT",
+  "keywords": [
+    "behavioural-intelligence",
+    "europe",
+    "consumer-markets",
+    "mcp",
+    "connector"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.kwlineage.com/skill/connect/",
+  "supportUrl": "https://www.kwlineage.com/contact/",
+  "privacyPolicyUrl": "https://www.kwlineage.com/privacy/",
+  "termsOfServiceUrl": "https://www.kwlineage.com/terms/"
+}
