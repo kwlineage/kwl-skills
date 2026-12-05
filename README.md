@@ -15,11 +15,12 @@ claude plugin install kwl@kwlineage
 
 ## It needs the KWL connector
 
-The skill calls no endpoint of its own, holds no credential, and declares no MCP server. It
-routes questions to the tools the KWL connector serves, and it is the connector — not this
-file — that decides what is published and what is withheld in the current edition.
+The skill calls no endpoint of its own and holds no credential. The plugin declares the KWL
+connector, so installing it offers the connection, and it is the connector — not this file —
+that decides what is published and what is withheld in the current edition.
 
-The connector is listed separately, and that listing is where to add it:
+The connector is also listed on its own, at the same address, so a holder of both is offered
+one connection rather than two:
 **<https://claude.ai/directory/kwl-cadence>**
 
 ## What it refuses to do
