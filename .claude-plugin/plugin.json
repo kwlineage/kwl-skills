@@ -17,7 +17,7 @@
     "mcp",
     "connector"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.kwlineage.com/skill/connect/",
   "supportUrl": "https://www.kwlineage.com/contact/",
   "privacyPolicyUrl": "https://www.kwlineage.com/privacy/",
